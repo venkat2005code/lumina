@@ -14,19 +14,32 @@
     --admin-glass-bg: rgba(255, 255, 255, 0.85);
     --admin-border: rgba(0, 0, 0, 0.05);
     --admin-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    --admin-bg: #fcfaf8;
     --sidebar-width: 280px;
+}
+
+/* Dark Theme Variables */
+.dark-theme {
+    --admin-sidebar-bg: #0f0d0b;
+    --admin-primary-text: #f5f0e8;
+    --admin-muted-text: #a09085;
+    --admin-card-bg: #1c1813;
+    --admin-glass-bg: rgba(28, 24, 19, 0.85);
+    --admin-border: rgba(255, 255, 255, 0.08);
+    --admin-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    --admin-bg: #0d0b09;
 }
 
 /* Base Body Styles */
 .admin-body {
-    background-color: #fcfaf8;
+    background-color: var(--admin-bg);
     margin: 0;
     font-family: 'Montserrat', sans-serif;
     color: var(--admin-primary-text);
     display: flex;
     min-height: 100vh;
     overflow-x: hidden;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 /* Sidebar Styling */

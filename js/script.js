@@ -34,6 +34,9 @@ function initThemeToggle() {
     }
 
     toggleBtns.forEach(btn => {
+        if (btn.dataset.themeBound) return; // Avoid double binding
+        btn.dataset.themeBound = 'true';
+
         btn.addEventListener('click', (e) => {
             e.preventDefault();
             const isDark = html.classList.toggle('dark-mode');

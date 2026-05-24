@@ -23,6 +23,18 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/admin-dashboard.css">
     <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Theme & Direction Restorer -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('lumina-theme');
+            if (saved === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+            }
+            const savedDir = localStorage.getItem('site-dir') || 'ltr';
+            document.documentElement.setAttribute('dir', savedDir);
+        })();
+    </script>
     <style>
         /* ===== ADMIN SIDEBAR MOBILE: FORCE VISIBILITY ===== */
         @media (max-width: 768px) {
@@ -573,6 +585,9 @@
             <div class="nav-group">
                 <span class="nav-label">Admin Control</span>
                 <ul>
+                    <li class="nav-item" data-tab="settings">
+                        <a href="#"><i class="fas fa-cog"></i> <span>Settings</span></a>
+                    </li>
                     <li class="nav-item">
                         <a href="home1.html"><i class="fas fa-sign-out-alt"></i> <span>Exit Dashboard</span></a>
                     </li>
@@ -1672,7 +1687,7 @@
         });
 
 
-        // Simulating Bar Chart Animation
+        // Bar Chart Animation on load
         document.addEventListener('DOMContentLoaded', () => {
             const bars = document.querySelectorAll('.bar-pill');
             bars.forEach(bar => {
@@ -1683,21 +1698,7 @@
                 }, 500);
             });
 
-            // Debug: Ensure settings tab is accessible
-            const settingsTab = document.getElementById('settings');
-            const settingsNavItem = document.querySelector('[data-tab="settings"]');
-
-            if (settingsTab && settingsNavItem) {
-                console.log('Settings tab found:', settingsTab);
-                console.log('Settings nav item found:', settingsNavItem);
-
-            // Force settings tab to be visible for testing
-            if (settingsTab) {
-                settingsTab.style.display = 'block';
-                settingsTab.classList.add('active');
-            }
-            
-            // Re-initialize theme toggle specifically for dashboard
+            // Re-initialize theme toggle for dashboard
             if (typeof initThemeToggle === 'function') {
                 initThemeToggle();
             }

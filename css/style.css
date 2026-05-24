@@ -1,6 +1,6 @@
 footer {
-    background-color: #f7f6f4 !important;
-    /* Match header background */
+    background-color: #f7f6f4;
+    /* Default light footer background — dark pages override via inline style */
 }
 
 
@@ -466,11 +466,11 @@ header.scrolled {
 .logo {
     display: flex;
     align-items: center;
-    gap: 8px; /* Reduced gap */
+    gap: 0; /* No gap — prevents "LU MINA" text split */
     font-family: var(--font-serif);
-    font-size: 1.8rem; /* Slightly reduced size */
+    font-size: 1.6rem; /* Slightly reduced */
     font-weight: 400;
-    letter-spacing: 2px; /* Reduced letter spacing */
+    letter-spacing: 2px;
     text-transform: uppercase;
     color: inherit;
     text-decoration: none;
@@ -480,13 +480,15 @@ header.scrolled {
 /* Stylized Diamond Icon */
 .logo::before {
     content: '';
-    width: 24px;
-    height: 24px;
+    width: 20px;
+    height: 20px;
     background: linear-gradient(135deg, #c5a059 0%, #ecd6aa 50%, #c5a059 100%);
     clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
     display: inline-block;
+    flex-shrink: 0;
     animation: goldShimmer 3s infinite linear;
     box-shadow: 0 0 10px rgba(197, 160, 89, 0.4);
+    margin-inline-end: 8px; /* Gap between icon and text only */
 }
 
 .logo span {
@@ -727,6 +729,31 @@ nav>ul {
     }
 }
 
+/* ── Premium Gold Button ── */
+.btn-gold {
+    background: var(--accent-gold);
+    color: white;
+    padding: 16px 48px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: 1px solid var(--accent-gold);
+    border-radius: var(--border-radius, 8px); /* Standardized corner radius */
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-gold:hover {
+    background: transparent;
+    color: var(--accent-gold);
+    box-shadow: 0 4px 15px rgba(197, 160, 89, 0.2);
+}
+
+
 /* ── Hamburger Toggle Button ── */
 .mobile-menu-toggle {
     display: none;
@@ -889,7 +916,7 @@ nav>ul {
 }
 
 .footer-brand .logo {
-    color: #000000 !important;
+    color: var(--secondary-bg);
     margin-bottom: 30px;
 }
 
@@ -990,5 +1017,56 @@ nav>ul {
     body {
         width: 100%;
         overflow-x: hidden;
+    }
+}
+
+/* ── 360px ultra-small screen adjustments ── */
+@media (max-width: 390px) {
+    .hero-layout-centered {
+        padding: 70px 15px;
+    }
+
+    .hero-layout-centered h1 {
+        font-size: 2rem !important;
+        letter-spacing: 2px !important;
+        line-height: 1.2;
+    }
+
+    .hero-layout-centered p {
+        font-size: 0.95rem;
+    }
+
+    .hero-buttons-centered {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero-buttons-centered .btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 0.8rem;
+    }
+
+    .contact-info-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header {
+        padding: 0 12px;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+    .btn-gold {
+        padding: 10px 20px;
+        font-size: 0.75rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 }

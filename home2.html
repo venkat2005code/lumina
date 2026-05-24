@@ -23,6 +23,19 @@
     <link rel="stylesheet" href="css/rtl.css">
     <link rel="stylesheet" href="css/mobile-nav.css">
     <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Theme & Direction Restorer -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('lumina-theme');
+            if (saved === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+            }
+            const savedDir = localStorage.getItem('site-dir') || 'ltr';
+            document.documentElement.setAttribute('dir', savedDir);
+        })();
+    </script>
+
     <!-- External Assets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
@@ -134,6 +147,7 @@
             transition: 0.4s;
             display: inline-block;
             border: 1px solid var(--accent-gold);
+            border-radius: 8px; /* Standardized corner radius */
         }
 
         .btn-gold:hover {
@@ -335,6 +349,35 @@
                 grid-column: 1 / -1;
             }
         }
+
+        /* 360px ultra-small fixes */
+        @media (max-width: 390px) {
+            .section-hero h1 {
+                font-size: 2.5rem !important;
+                letter-spacing: 4px !important;
+            }
+
+            .section-hero p {
+                font-size: 0.9rem !important;
+            }
+
+            .section-hero .accent-font {
+                font-size: 2rem !important;
+            }
+
+            .hero-btns {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .hero-btns a {
+                width: 100%;
+                padding: 15px !important;
+                text-align: center;
+                justify-content: center;
+                display: block;
+            }
+        }
     </style>
 </head>
 
@@ -500,7 +543,7 @@
             <div style="display: grid; grid-template-columns: 1fr 1fr; min-height: 800px; align-items: center;" class="grid-balanced">
                 <div style="padding: 100px 10%; color: white;" data-aos="fade-right">
                     <span style="color: var(--accent-gold); letter-spacing: 10px; font-size: 0.8rem; display: block; margin-bottom: 30px; text-transform: uppercase;">A Personal Legacy</span>
-                    <h3 style="font-size: 4.5rem; line-height: 1.1; margin-bottom: 40px; font-weight: 300;">The Art of Bespoke</h3>
+                    <h3 style="font-size: 4.5rem; line-height: 1.1; margin-bottom: 40px; font-weight: 300; color: #f0e8dc;">The Art of Bespoke</h3>
                     <p style="color: rgba(255,255,255,0.7); line-height: 2; font-size: 1.2rem; margin-bottom: 50px;">Transform your most intimate dreams into tangible radiance. Our Bespoke Studio offers a rare opportunity to collaborate directly with our master designers. From the first charcoal sketch to the final hand-polish, every detail is meticulously tailored to reflect your unique story and timeless elegance.</p>
                     <div style="display: flex; gap: 30px;" class="hero-btns">
                         <a href="contact.html" class="btn-gold" style="padding: 20px 50px;">Private Consultation</a>

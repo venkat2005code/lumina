@@ -795,7 +795,7 @@
 /* Button Styles */
 .btn {
     padding: 1rem 2.5rem;
-    border-radius: 50px;
+    border-radius: var(--border-radius, 8px); /* Standardized corner radius */
     text-decoration: none;
     font-weight: 600;
     text-transform: uppercase;

@@ -23,6 +23,18 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/auth.css">
     <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Theme & Direction Restorer -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('lumina-theme');
+            if (saved === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+            }
+            const savedDir = localStorage.getItem('site-dir') || 'ltr';
+            document.documentElement.setAttribute('dir', savedDir);
+        })();
+    </script>
 </head>
 
 <body class="auth-active">

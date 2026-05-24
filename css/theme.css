@@ -647,3 +647,171 @@ h1, h2, h3, h4, h5, h6, p, span, a, i, button {
     transition-duration: 0.35s;
     transition-timing-function: ease;
 }
+
+/* ════════════════════════════════════════════════
+   SERVICES PAGE — DARK MODE CARD OVERRIDES
+   ════════════════════════════════════════════════ */
+
+/* Services Overview Cards (white bg by default) */
+html.dark-mode .service-card {
+    background: #1c1813 !important;
+    border-color: rgba(197, 160, 89, 0.15) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+}
+
+html.dark-mode .service-card h4 {
+    color: #f0e8dc !important;
+}
+
+html.dark-mode .service-card p {
+    color: #9e8e7e !important;
+}
+
+/* Make services grid cards equal height */
+html.dark-mode .services-grid {
+    align-items: stretch;
+}
+
+/* Appraisal cards */
+html.dark-mode .appraisal-card {
+    background: #1c1813 !important;
+    border-color: rgba(197, 160, 89, 0.15) !important;
+}
+
+html.dark-mode .appraisal-card h4 {
+    color: #f0e8dc !important;
+}
+
+html.dark-mode .appraisal-card p {
+    color: #9e8e7e !important;
+}
+
+html.dark-mode .appraisal-features li {
+    color: #9e8e7e !important;
+}
+
+/* ════════════════════════════════════════════════
+   CONTACT PAGE — DARK MODE CARD OVERRIDES
+   ════════════════════════════════════════════════ */
+
+/* Contact Option Cards */
+html.dark-mode .option-card {
+    background: #1c1813 !important;
+    border-color: rgba(197, 160, 89, 0.15) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+}
+
+html.dark-mode .option-card h4 {
+    color: #f0e8dc !important;
+}
+
+html.dark-mode .option-card p,
+html.dark-mode .option-details p {
+    color: #9e8e7e !important;
+}
+
+html.dark-mode .option-details {
+    background: rgba(197, 160, 89, 0.06) !important;
+}
+
+html.dark-mode .option-details strong {
+    color: #c5a059 !important;
+}
+
+/* New York Flagship / Location Card */
+html.dark-mode .location-card {
+    background: #1c1813 !important;
+    border-color: rgba(197, 160, 89, 0.15) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+}
+
+html.dark-mode .location-card h4 {
+    color: #f0e8dc !important;
+}
+
+html.dark-mode .detail-content h5 {
+    color: #c5a059 !important;
+}
+
+html.dark-mode .detail-content p {
+    color: #9e8e7e !important;
+}
+
+/* Contact FAQ Items */
+html.dark-mode .faq-item {
+    background: #1c1813 !important;
+    border-color: rgba(197, 160, 89, 0.12) !important;
+}
+
+html.dark-mode .faq-question h4 {
+    color: #f0e8dc !important;
+}
+
+html.dark-mode .faq-answer p {
+    color: #9e8e7e !important;
+}
+
+html.dark-mode .faq-question:hover {
+    background: rgba(197, 160, 89, 0.06) !important;
+}
+
+/* Contact Newsletter Section (gold bg) */
+html.dark-mode .contact-newsletter {
+    background: rgba(197, 160, 89, 0.15) !important;
+}
+
+html.dark-mode .contact-newsletter h2,
+html.dark-mode .contact-newsletter p {
+    color: #f0e8dc !important;
+}
+
+/* Accordion (contact FAQ) */
+html.dark-mode .accordion-item {
+    background: #1c1813 !important;
+    border-color: rgba(197, 160, 89, 0.12) !important;
+}
+
+html.dark-mode .accordion-header {
+    background: #1c1813 !important;
+    color: #f0e8dc !important;
+}
+
+html.dark-mode .accordion-header span {
+    color: #f0e8dc !important;
+}
+
+html.dark-mode .accordion-content p {
+    color: #9e8e7e !important;
+}
+
+/* ════════════════════════════════════════════════
+   FOOTER — DARK MODE OVERRIDES
+   ════════════════════════════════════════════════ */
+
+/* Ensure footer with inline dark bg stays dark */
+html.dark-mode footer[style*="background: #0f0d0c"],
+html.dark-mode footer[style*="background:#0f0d0c"] {
+    background: #080706 !important;
+}
+
+html.dark-mode .footer-brand p {
+    color: #6b5c50 !important;
+}
+
+html.dark-mode .footer-links h4 {
+    color: #c5a059 !important;
+}
+
+html.dark-mode .footer-links ul li a {
+    color: #6b5c50 !important;
+}
+
+html.dark-mode .footer-links ul li a:hover {
+    color: #c5a059 !important;
+}
+
+html.dark-mode .footer-bottom {
+    color: #4a3e33 !important;
+    border-top-color: rgba(197, 160, 89, 0.08) !important;
+}
+

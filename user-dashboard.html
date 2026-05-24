@@ -25,6 +25,18 @@
     <link rel="stylesheet" href="css/user-dashboard.css">
     <link rel="stylesheet" href="css/hamburger.css">
     <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Theme & Direction Restorer -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('lumina-theme');
+            if (saved === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+            }
+            const savedDir = localStorage.getItem('site-dir') || 'ltr';
+            document.documentElement.setAttribute('dir', savedDir);
+        })();
+    </script>
 </head>
 
 <body class="dashboard-body">

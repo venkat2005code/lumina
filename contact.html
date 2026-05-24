@@ -22,6 +22,18 @@
     <link rel="stylesheet" href="css/contact-faq.css">
     <link rel="stylesheet" href="css/theme.css">
 
+    <!-- Theme & Direction Restorer -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('lumina-theme');
+            if (saved === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+            }
+            const savedDir = localStorage.getItem('site-dir') || 'ltr';
+            document.documentElement.setAttribute('dir', savedDir);
+        })();
+    </script>
+
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
