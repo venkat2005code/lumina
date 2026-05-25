@@ -7,8 +7,22 @@
     background: linear-gradient(135deg, var(--secondary-bg) 0%, rgba(26, 21, 16, 0.9) 50%, var(--primary-bg) 100%);
     display: flex;
     align-items: center;
+    justify-content: center;
     position: relative;
     overflow: hidden;
+}
+
+
+
+.section-title {
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    color: var(--secondary-bg);
+    margin-bottom: 2rem;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+    text-align: center;
+    font-family: var(--font-serif);
 }
 
 .hero-background {
@@ -144,10 +158,14 @@
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
     margin-top: 4rem;
-    align-items: stretch; /* Equal height cards */
+    align-items: stretch;
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 2rem;
 }
 
 .service-card {
@@ -950,15 +968,19 @@
 /* Button Styles */
 .btn {
     padding: 1rem 2.5rem;
-    border-radius: var(--border-radius, 8px); /* Standardized corner radius */
+    border-radius: var(--border-radius, 8px);
     text-decoration: none;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
     transition: all 0.3s ease;
     border: 2px solid transparent;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     cursor: pointer;
+    text-align: center;
+    min-height: 50px;
 }
 
 .btn-primary {

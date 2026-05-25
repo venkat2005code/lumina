@@ -1,6 +1,7 @@
 footer {
-    background-color: #f7f6f4;
-    /* Default light footer background — dark pages override via inline style */
+    background-color: var(--secondary-bg);
+    color: var(--text-light);
+    padding: 60px 5%;
 }
 
 
@@ -21,7 +22,21 @@ footer {
     --secondary-bg: #1a1510;
     --accent-gold: #c5a059;
     --accent-gold-light: #e6c98c;
-    --text-dark: #1a1510; /* Shared Hero Centered Layout */
+    --text-dark: #1a1510;
+    --text-light: #f5f0e8;
+    --text-muted: #6b5c50; /* Improved contrast */
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-sans: 'Montserrat', sans-serif;
+    --font-accent: 'Montserrat', sans-serif; /* Replaced Great Vibes with clean font */
+    --header-height: 80px;
+    --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: 0.3s ease;
+    --border-radius: 8px; /* Standardized corner radius */
+}
+
+/* Shared Hero Centered Layout */
 .hero-layout-centered {
     display: flex;
     justify-content: center;
@@ -34,6 +49,7 @@ footer {
 
 .hero-layout-centered .hero-content {
     max-width: 800px;
+    text-align: center;
 }
 
 .hero-layout-centered h1 {
@@ -88,18 +104,6 @@ footer {
     opacity: 0.3;
     filter: grayscale(0.5);
 }
-    --text-light: #f5f0e8;
-    --text-muted: #6b5c50; /* Improved contrast */
-    --glass-bg: rgba(255, 255, 255, 0.85);
-    --glass-border: rgba(255, 255, 255, 0.2);
-    --font-serif: 'Cormorant Garamond', serif;
-    --font-sans: 'Montserrat', sans-serif;
-    --font-accent: 'Montserrat', sans-serif; /* Replaced Great Vibes with clean font */
-    --header-height: 80px;
-    --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-fast: 0.3s ease;
-    --border-radius: 8px; /* Standardized corner radius */
-}
 
 [dir="rtl"] {
     --font-serif: 'Cormorant Garamond', serif;
@@ -132,6 +136,15 @@ h4,
 .serif {
     font-family: var(--font-serif);
     font-weight: 500;
+}
+
+section h2, .section-title {
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    color: var(--secondary-bg);
+    margin-bottom: 1rem;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
 }
 
 .accent-font {
@@ -916,12 +929,12 @@ nav>ul {
 }
 
 .footer-brand .logo {
-    color: var(--secondary-bg);
+    color: var(--text-light);
     margin-bottom: 30px;
 }
 
 .footer-brand p {
-    color: var(--text-muted);
+    color: rgba(245, 240, 232, 0.8);
     font-size: 0.95rem;
 }
 
@@ -936,8 +949,9 @@ nav>ul {
 }
 
 .footer-links ul li a {
-    color: var(--text-muted);
+    color: rgba(245, 240, 232, 0.8);
     font-size: 0.9rem;
+    transition: color 0.3s ease;
 }
 
 .footer-links ul li a:hover {
@@ -947,10 +961,10 @@ nav>ul {
 
 .footer-bottom {
     padding-top: 30px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(197, 160, 89, 0.3);
     text-align: center;
     font-size: 0.85rem;
-    color: var(--text-muted);
+    color: rgba(245, 240, 232, 0.7);
 }
 
 /* Responsive */

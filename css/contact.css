@@ -7,8 +7,22 @@
     background: linear-gradient(135deg, var(--secondary-bg) 0%, rgba(26, 21, 16, 0.9) 50%, var(--primary-bg) 100%);
     display: flex;
     align-items: center;
+    justify-content: center;
     position: relative;
     overflow: hidden;
+}
+
+
+
+.section-title {
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    color: var(--secondary-bg);
+    margin-bottom: 2rem;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+    text-align: center;
+    font-family: var(--font-serif);
 }
 
 .hero-background {
@@ -167,10 +181,10 @@
     .option-card .btn {
         width: 80%;
         max-width: 320px;
-        margin: 0 auto 0  auto;
+        margin: 0 auto;
+        text-align: center;
         align-self: flex-end;
     }
-}
 }
 
 .option-card {
@@ -795,15 +809,19 @@
 /* Button Styles */
 .btn {
     padding: 1rem 2.5rem;
-    border-radius: var(--border-radius, 8px); /* Standardized corner radius */
+    border-radius: var(--border-radius, 8px);
     text-decoration: none;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
     transition: all 0.3s ease;
     border: 2px solid transparent;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     cursor: pointer;
+    text-align: center;
+    min-height: 50px;
 }
 
 .btn-primary {
